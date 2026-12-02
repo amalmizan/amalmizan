@@ -1,16 +1,30 @@
-## Hi there 👋
+# Halo, Saya Mizan Fadlul Amal 👋
 
-<!--
-**amalmizan/amalmizan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mahasiswa **Sistem Informasi (Semester 1)** dengan latar belakang pendidikan Teknik Komputer dan Jaringan. Terbiasa bekerja dengan standar operasional prosedur (SOP), teliti, dan saat ini sedang mendalami pengembangan perangkat lunak serta basis data.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Keterampilan & Teknologi yang Dipelajari
+* **Bahasa Pemrograman:** Python (Dasar)
+* **Basis Data:** MySQL (Dasar)
+* **Perancangan Sistem:** Flowchart
+* **Jaringan Komputer:** Instalasi & Konfigurasi Router, Wi-Fi, Troubleshooting Jaringan
+
+---
+
+### 💼 Pengalaman
+**Asisten Teknisi Jaringan — PT Bareka Net** *(Okt 2023 – Des 2023)*
+* Membantu instalasi jaringan internet/Wi-Fi serta konfigurasi perangkat router.
+* Melakukan perawatan, pemeriksaan kualitas (*quality check*), dan *troubleshooting* jaringan klien sesuai SOP.
+
+---
+
+### 🎓 Pendidikan
+* **S1 Sistem Informasi** *(Sedang menempuh — Semester 1)*
+* **SMK Nusa Mandiri** — Teknik Komputer dan Jaringan *(2022 – 2025)*
+
+---
+
+### 📫 Kontak
+* **Email:** amalmizan78@gmail.com
+* **Lokasi:** Pemalang, Jawa Tengah
